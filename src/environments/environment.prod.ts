@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: true,
+  Base_url:`https://post-server-omega.vercel.app/api`
 };

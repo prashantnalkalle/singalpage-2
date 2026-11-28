@@ -1,0 +1,8 @@
+.postcard{
+    display: flex;
+    flex-direction: column;
+
+        mat-card-content{
+            flex-grow: 1;
+        }
+}

@@ -1,0 +1,17 @@
+
+<div class="row mt-3 d-flex justify-content-center align-items-center">
+    <h2 class="m-0">Add Post</h2>
+    <button (click)="onAdd()" class="ml-2" mat-mini-fab color="primary">
+        <mat-icon>
+            add
+        </mat-icon>
+    </button>
+</div>
+
+
+
+<div class="row mt-3">
+    <div class="col-md-4 my-3" *ngFor="let post of postArr">
+        <app-post-card (emitremoveId)="removePost($event)"  [postObj]="post"></app-post-card>
+    </div>
+</div>
